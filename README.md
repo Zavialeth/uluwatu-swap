@@ -1,12 +1,12 @@
 # UluwatuSwap – V3 Mini DEX
 
-> ⚠️ **Educational Project – Not a Production DEX**  
+>  **Educational Project – Not a Production DEX**  
 > UluwatuSwap is a **learning project** built to explore the mechanics of a decentralized exchange (DEX) using SushiSwap V3 smart contracts on Arbitrum.  
 > This is **not a serious or production-ready DEX** and should **not** be used for commercial purposes.
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 UluwatuSwap is a lightweight **V3 Mini DEX** that allows users to:
 
@@ -22,19 +22,19 @@ The goal of this project is to **learn and experiment** with modern DeFi tooling
 
 ---
 
-## 🌐 Live Demo
+##  Live Demo
 
 You can try out the UluwatuSwap dApp here:  
 [https://uluwatu-swap.vercel.app](https://uluwatu-swap.vercel.app)
 
-> ⚠️ **Important:**  
+>  **Important:**  
 > - This is an **educational project only**.  
 > - The DeFiD token has **no real-world value**.  
 > - Do **not** use real funds you cannot afford to lose.
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Layer          | Technology |
 |----------------|------------|
@@ -46,7 +46,7 @@ You can try out the UluwatuSwap dApp here:
 
 ---
 
-## 🔗 Key Addresses (Arbitrum One)
+##  Key Addresses (Arbitrum One)
 
 | Component             | Address |
 |-----------------------|---------|
@@ -60,21 +60,21 @@ You can try out the UluwatuSwap dApp here:
 
 ---
 
-## 📧 Contact
+## Contact
 
 For questions, feedback, or suggestions:  
 **E-mail:** [zavial@dmail.ai](mailto:zavial@dmail.ai)
 
 ---
 
-## 🌴 About the Name
+##  About the Name
 
 **Uluwatu** is a famous surfing spot in Bali, Indonesia.  
-Just like surfing, diving into DeFi can be exciting and risky — so always stay balanced and ride the wave responsibly! 🌊
+Just like surfing, diving into DeFi can be exciting and risky — so always stay balanced and ride the wave responsibly! 
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 > **Use at Your Own Risk**  
 > This project is for **educational purposes only**.  
@@ -88,7 +88,7 @@ Just like surfing, diving into DeFi can be exciting and risky — so always stay
 
 ---
 
-## 📝 License
+##  License
 
 This project is open-source and available under the [MIT License](./LICENSE).
 
